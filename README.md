@@ -74,7 +74,7 @@ Most Android readers force a trade-off: bloated engines trapped in decade-old UI
 Part of the **Mysivate by Tshusui** indie software ecosystem:
 
 - **[MyBbook](https://github.com/Tshusui/MyBbook)** — Offline multi-format e-book & manga reader (`Mysivate Elite V5`)
-- **[tsusuicide](https://tshusui.github.io/)** — Offline Hi-Res & Bit-Perfect audio player (`Mysivate Core v5`)
+- **[tsusilent](https://tshusui.github.io/)** — Offline Hi-Res & Bit-Perfect audio player (`Mysivate Core v5`)
 - **[tsuvio](https://tshusui.github.io/)** — Offline media & video suite (`Mysivate Hybrid Core V5`)
 - **[tsuspek](https://tshusui.github.io/)** — Audio spectrogram analyzer
 - **[tsurose](https://tshusui.github.io/)** — Lightweight browser
